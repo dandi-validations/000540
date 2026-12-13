@@ -1,0 +1,11 @@
+--- Validation Summary ---
+Total issues: 2970
+By severity:
+  ERROR: 1980
+  INFO: 990
+By validator:
+  nwbinspector: 1980
+  dandi: 990
+By standard:
+  N/A: 1980
+  DANDI-LAYOUT: 990
